@@ -15,9 +15,9 @@ list : danh sách
 +: cộng
 -:  trừ
 *: nhân
-/ : chia
-// : chia lấy phần nguyên
-** : lũy thừa
+/: chia
+//: chia lấy phần nguyên
+**: lũy thừa
 
 3.toán tử so sánh
 >: lớn hơn
